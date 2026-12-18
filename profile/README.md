@@ -1,19 +1,20 @@
-<p align="center"><img src="https://raw.githubusercontent.com/ARA-VPN-Project/ARA-VPN/main/docs/assets/hero.svg" alt="ARA VPN — ваш интернет, ваш маршрут" width="1100"></p>
+<picture>
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/ARA-VPN-Project/ARA-VPN/main/docs/assets/hero-mobile.svg">
+  <img src="https://raw.githubusercontent.com/ARA-VPN-Project/ARA-VPN/main/docs/assets/hero.svg" width="100%" alt="Устройство подключается к входу в России. Для части сайтов настроен выход через Нидерланды с двумя резервными каналами.">
+</picture>
 
-## Своя сеть для доступа к нужным сервисам
+# [ARA VPN](https://github.com/ARA-VPN-Project/ARA-VPN)
 
-**ARA VPN** соединяет входные и выходные ноды, правила сервисов, подписки и
-ограничения в одной панели. Своя инфраструктура, понятные маршруты, Web UI и CLI.
+Телефон и домашний роутер могут использовать одну подписку. Например, видео идёт через Нидерланды, а местные сайты видят российский адрес. Если у сервиса появится новый домен, добавьте его в правило на сервере. Ссылка на устройствах останется прежней.
 
-- **Входной VPS + зарубежный выход** — управляйте всей цепочкой подключения.
-- **Домашний вход + Нидерланды** — Debian дома и внешний VPS; для входа домой
-  нужен белый IP и роутер с пробросом порта.
-- **Один внешний сервер** — начните с прямого VPN и расширяйте сеть позже.
-- **Семья или команда** — отдельные устройства и один контролируемый бюджет.
+Начать можно с одного VPS на Debian 13. Если для разных сайтов нужны разные адреса выхода, подключите второй сервер. Вход можно разместить дома, если у вас есть белый IP и возможность пробросить порт. Для проверки откройте с телефона два сайта с разными правилами и сравните адреса выхода.
 
-[**Открыть проект →**](https://github.com/ARA-VPN-Project/ARA-VPN) ·
-[Установка](https://github.com/ARA-VPN-Project/ARA-VPN#начать) ·
-[Скриншоты](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/SCREENSHOTS.md) ·
-[English](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/README.en.md)
+[Установить](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/GETTING_STARTED.md) · [Выбрать схему сети](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/USE_CASES.md) · [Посмотреть панель](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/SCREENSHOTS.md) · [Обновить сервер](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/RELEASE_0.1.6.md)
 
-Self-hosted VPN routing for censorship circumvention. Your entry point. The exit you choose.
+## English
+
+Use one VPN subscription on your phone and home router. Send video traffic through a server in the Netherlands while local sites see your usual IP. When a service adds a domain, change the rule once on the server. Both devices keep their subscription link.
+
+Start with one Debian 13 VPS. Add a second server when you need a different exit for selected sites. A home entry needs a public IP address and port forwarding. Try two sites with different rules and check which IP each sees.
+
+[How it works](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/README.en.md) · [Install](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/GETTING_STARTED.en.md) · [Compare setups](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/USE_CASES.en.md) · [Upgrade](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/RELEASE_0.1.6.en.md)
