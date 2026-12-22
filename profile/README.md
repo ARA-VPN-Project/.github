@@ -9,7 +9,7 @@
 
 Начать можно с одного VPS на Debian 13. Если для разных сайтов нужны разные адреса выхода, подключите второй сервер. Вход можно разместить дома, если у вас есть белый IP и возможность пробросить порт. Для проверки откройте с телефона два сайта с разными правилами и сравните адреса выхода.
 
-[Установить](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/GETTING_STARTED.md) · [Выбрать схему сети](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/USE_CASES.md) · [Посмотреть панель](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/SCREENSHOTS.md) · [Обновить сервер](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/RELEASE_0.1.6.md)
+[v0.1.6](https://github.com/ARA-VPN-Project/ARA-VPN/releases/tag/v0.1.6) · [Установить](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/GETTING_STARTED.md) · [Выбрать схему сети](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/USE_CASES.md) · [Посмотреть панель](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/SCREENSHOTS.md) · [Обновить сервер](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/RELEASE_0.1.6.md)
 
 ## English
 
@@ -17,4 +17,4 @@ Use one VPN subscription on your phone and home router. Send video traffic throu
 
 Start with one Debian 13 VPS. Add a second server when you need a different exit for selected sites. A home entry needs a public IP address and port forwarding. Try two sites with different rules and check which IP each sees.
 
-[How it works](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/README.en.md) · [Install](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/GETTING_STARTED.en.md) · [Compare setups](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/USE_CASES.en.md) · [Upgrade](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/RELEASE_0.1.6.en.md)
+[v0.1.6](https://github.com/ARA-VPN-Project/ARA-VPN/releases/tag/v0.1.6) · [How it works](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/README.en.md) · [Install](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/GETTING_STARTED.en.md) · [Compare setups](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/USE_CASES.en.md) · [Upgrade](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/RELEASE_0.1.6.en.md)
