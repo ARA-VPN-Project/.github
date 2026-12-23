@@ -5,7 +5,7 @@
 
 # [ARA VPN](https://github.com/ARA-VPN-Project/ARA-VPN)
 
-Телефон и домашний роутер могут использовать одну подписку. Например, видео идёт через Нидерланды, а местные сайты видят российский адрес. Если у сервиса появится новый домен, добавьте его в правило на сервере. Ссылка на устройствах останется прежней.
+Телефон и домашний роутер могут использовать одну подписку. Например, видео идёт через Нидерланды, а местные сайты видят IP-адрес российского узла. Если у сервиса появится новый домен, добавьте его в правило на сервере. Ссылка на устройствах останется прежней.
 
 Начать можно с одного VPS на Debian 13. Если для разных сайтов нужны разные адреса выхода, подключите второй сервер. Вход можно разместить дома, если у вас есть белый IP и возможность пробросить порт. Для проверки откройте с телефона два сайта с разными правилами и сравните адреса выхода.
 
@@ -13,7 +13,7 @@
 
 ## English
 
-Use one VPN subscription on your phone and home router. Send video traffic through a server in the Netherlands while local sites see your usual IP. When a service adds a domain, change the rule once on the server. Both devices keep their subscription link.
+Use one VPN subscription on your phone and home router. Send video traffic through a server in the Netherlands while local sites see the IP address of your Russian exit. When a service adds a domain, change the rule once on the server. Both devices keep their subscription link.
 
 Start with one Debian 13 VPS. Add a second server when you need a different exit for selected sites. A home entry needs a public IP address and port forwarding. Try two sites with different rules and check which IP each sees.
 
