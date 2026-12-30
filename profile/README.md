@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/ARA-VPN-Project/ARA-VPN/main/docs/assets/hero-mobile.svg">
-  <img src="https://raw.githubusercontent.com/ARA-VPN-Project/ARA-VPN/main/docs/assets/hero.svg" width="100%" alt="Устройство подключается к входу в России. Для части сайтов настроен выход через Нидерланды с двумя резервными каналами.">
+  <img src="https://raw.githubusercontent.com/ARA-VPN-Project/ARA-VPN/main/docs/assets/hero.svg" width="100%" alt="Устройство подключается к входу в России. Для части сайтов настроен выход через Нидерланды с тремя транспортами на выбор.">
 </picture>
 
 # [ARA VPN](https://github.com/ARA-VPN-Project/ARA-VPN)
@@ -9,7 +9,9 @@
 
 Начать можно с одного VPS на Debian 13. Если для разных сайтов нужны разные адреса выхода, подключите второй сервер. Вход можно разместить дома, если у вас есть белый IP и возможность пробросить порт. Для проверки откройте с телефона два сайта с разными правилами и сравните адреса выхода.
 
-[v0.1.6](https://github.com/ARA-VPN-Project/ARA-VPN/releases/tag/v0.1.6) · [Установить](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/GETTING_STARTED.md) · [Выбрать схему сети](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/USE_CASES.md) · [Посмотреть панель](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/SCREENSHOTS.md) · [Обновить сервер](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/RELEASE_0.1.6.md)
+**В версии 0.1.7** можно заранее настроить два аварийных пути для одной пары серверов. Если обычные подключения перестанут проходить, ARA сможет направить трафик к тому же выходу по WireGuard поверх IPIP или GRE. В панели видно, какой путь работает и сколько времени занимает ответ. [Как настроить резерв](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/EMERGENCY_PATHS.md)
+
+[v0.1.7](https://github.com/ARA-VPN-Project/ARA-VPN/releases/tag/v0.1.7) · [Установить](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/GETTING_STARTED.md) · [Выбрать схему сети](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/USE_CASES.md) · [Посмотреть панель](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/SCREENSHOTS.md) · [Обновить сервер](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/RELEASE_0.1.7.md)
 
 ## English
 
@@ -17,4 +19,6 @@ Use one VPN subscription on your phone and home router. Send video traffic throu
 
 Start with one Debian 13 VPS. Add a second server when you need a different exit for selected sites. A home entry needs a public IP address and port forwarding. Try two sites with different rules and check which IP each sees.
 
-[v0.1.6](https://github.com/ARA-VPN-Project/ARA-VPN/releases/tag/v0.1.6) · [How it works](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/README.en.md) · [Install](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/GETTING_STARTED.en.md) · [Compare setups](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/USE_CASES.en.md) · [Upgrade](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/RELEASE_0.1.6.en.md)
+**Version 0.1.7** lets you prepare two emergency paths between a pair of servers. If ordinary connections fail, ARA can reach the same exit over WireGuard carried by IPIP or GRE. The dashboard shows the active path and round-trip times. [Set up emergency paths](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/EMERGENCY_PATHS.en.md)
+
+[v0.1.7](https://github.com/ARA-VPN-Project/ARA-VPN/releases/tag/v0.1.7) · [How it works](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/README.en.md) · [Install](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/GETTING_STARTED.en.md) · [Compare setups](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/USE_CASES.en.md) · [Upgrade](https://github.com/ARA-VPN-Project/ARA-VPN/blob/main/docs/RELEASE_0.1.7.en.md)
